@@ -69,7 +69,7 @@ try {
 
                 if ($null -ne $size_bytes) { $cmdParams.SizeBytes = $size_bytes }
 
-                $vhd = New-VHD @cmdParams -PassThru
+                $vhd = New-VHD @cmdParams
                 $module.Result.size_bytes = [long]$vhd.Size
                 $module.Result.attached = [bool]$vhd.Attached
             }
